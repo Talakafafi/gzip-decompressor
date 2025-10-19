@@ -1,0 +1,3 @@
+com\example\gzip\DecompressController.class
+com\example\gzip\GzipDecompressorApplication.class
+com\example\gzip\GzipUtils.class
