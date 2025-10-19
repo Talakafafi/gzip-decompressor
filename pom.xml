@@ -9,7 +9,7 @@
     <packaging>jar</packaging>
 
     <name>gzip-decompressor</name>
-    <description>Simple GZIP Decompressor API</description>
+    <description>GZIP Decompressor API</description>
 
     <parent>
         <groupId>org.springframework.boot</groupId>
@@ -37,5 +37,4 @@
             </plugin>
         </plugins>
     </build>
-
 </project>
